@@ -6,3 +6,5 @@ Welcome to the codinggames wiki!
 ### Certificates
 
 ![Minecraft Coding - Microsoft](https://github.com/prathik25/codinggames/blob/main/minecraft_coding_certificate.jpeg)
+
+![Microsoft Coding - Microsoft](https://github.com/prathik25/codinggames/blob/main/minecraft_coding_certificate.jpeg)
